@@ -1,0 +1,17 @@
+Column Analyzed: Marks
+Total Records: 9
+Missing Values: 1
+Mean: 74.375
+Median: 81.5
+Standard Deviation: 15.555846971476674
+
+Name Frequency:
+vaish - 1
+shweta - 1
+sonu - 1
+omkar - 1
+om - 1
+siddhi - 1
+mayuri - 1
+prajwalit - 1
+vaishnavi - 1
